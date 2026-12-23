@@ -2,6 +2,8 @@
 
 I'm a deep learning engineer at [LIAT.AI](https://liat.ai), where I work on computer vision for football. On the side I'm teaching myself how LLM inference works under the hood, starting from PyTorch internals and going down to the GPU.
 
+ML is where I go deep. Around it I've spent time in other parts of CS too: DSA in Java, competitive programming and systems stuff in C++, and some web dev. That breadth is further down.
+
 A lot of code gets written with AI now, so for each project below I've said who actually wrote it.
 
 ## Inference engineering roadmap
@@ -28,7 +30,7 @@ A lot of code gets written with AI now, so for each project below I've said who 
 
 ## Web dev
 
-Before ML I did a fair bit of web development.
+Before ML I spent a while on web dev. These are basic projects, mostly simple APIs wired to a database, but they're how I learned how a backend fits together.
 
 | Project | What it is | Who wrote it |
 |---|---|---|
